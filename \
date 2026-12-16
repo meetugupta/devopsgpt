@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+gradio
+python-dotenv
+pandas
+datasets
+transformers
+accelerate
+evaluate
+scikit-learn
+pytest
+httpx
+ruff
